@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OOP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Ice Scramble</h1>
+    <button id="startBtn">Start</button>
+
+    <div id="game" style="display:none;">
+      <div id="levelDisplay"></div>
+      
+      <div id="timer">Time: 30</div>
+      <div id="scrambledWord"></div>
+      <input type="text" id="userInput" placeholder="Guess what?" autocomplete="off"/>
+      <button id="submitBtn">Go</button>
+      <div id="message"></div>
+      <div id="symbolLegend" class="symbol-color"></div>
+      <div id="scoreDisplay">Score: 0</div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
